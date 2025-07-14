@@ -1,0 +1,10 @@
+env/
+flask
+openai
+twilio
+python-dotenv
+.env
+__pycache__/
+*.pyc
+venv/
+env/
